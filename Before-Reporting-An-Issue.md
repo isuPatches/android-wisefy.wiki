@@ -4,7 +4,7 @@ Make sure your issue includes the following:
 * A code snippet of how you are getting a WiseFy instance
 * A code snippet of how you are using WiseFy
 * The method being called and description of the issue
-* What Android device you are using as well as SDK
+* What Android device you are using as well as SDK version
 
 Logs are also **extremely** helpful.
 
