@@ -9,3 +9,5 @@ Make sure your issue includes the following:
 Logs are also **extremely** helpful.
 
 Questions are welcome, but please be mindful and keep chatter to a minimum.
+
+Also, please check the [Issues Board](https://github.com/isuPatches/WiseFy/issues) and the [Main Board](https://github.com/isuPatches/WiseFy/projects/1) to make sure it's not already being worked on.
