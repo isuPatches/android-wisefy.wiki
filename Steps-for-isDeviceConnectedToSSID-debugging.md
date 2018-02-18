@@ -18,7 +18,7 @@ implementation project(":wisefy-release") // For test
 4. Use this code in the onCreate of a test activity (replacing the "CantTouchThis5g" with your network)
 
 ```java
-WiseFy wisefy = new WiseFy.brains(this).getSmarts();
+WiseFy wisefy = new WiseFy.brains(this).logging(true).getSmarts();
 
 // Ensure WiFi is enabled
 if (!wisefy.isWifiEnabled()) {
