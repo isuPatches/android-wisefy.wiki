@@ -1,0 +1,49 @@
+1. Download aar
+2. Import aar into project
+
+![New Module](https://github.com/isuPatches/WiseFy/blob/2.x/documentation/new-module.png)
+
+![Import AAR](https://github.com/isuPatches/WiseFy/blob/2.x/documentation/import-aar.png)
+
+![WiseFy Release](https://github.com/isuPatches/WiseFy/blob/2.x/documentation/wisefy-release.aar.png)
+
+3. Adjust your gradle (comment out WiseFy from Jcenter / Maven Central and import local aar)
+
+```groovy
+// WiseFy
+// implementation 'com.isupatches:wisefy:2.0.1' // Commented out for test
+implementation project(":wisefy-release") // For test
+```
+
+4. Use this code in the onCreate of a test activity (replacing the "CantTouchThis5g" with your network)
+
+```java
+WiseFy wisefy = new WiseFy.brains(this).getSmarts();
+
+// Ensure WiFi is enabled
+if (!wisefy.isWifiEnabled()) {
+    wisefy.enableWifi();
+}
+
+// Check if we're connected to the desired network
+if (wisefy.isDeviceConnectedToSSID("CantTouchThis5g")){
+    return; // Early return
+}
+
+// The following line will disconnect from any current network and switch to the desired network
+wisefy.connectToNetwork("CantTouchThis5g", 3000);
+```
+
+5. Filter the logs on WiseFy
+
+![Logcat](https://github.com/isuPatches/WiseFy/blob/2.x/documentation/logcat.png)
+
+Please note `available: true` and `state: CONNECTED/CONNECTED`.  
+
+I am looking to verify three things:
+
+1. We correctly see a network with a matching SSID
+2. That the network we're trying to connect to is available 
+3. That the network we're trying to connect to is connected
+
+After the logs are collected, we can see what is going on :)
