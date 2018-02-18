@@ -38,6 +38,18 @@ wisefy.connectToNetwork("CantTouchThis5g", 3000);
 
 ![Logcat](https://github.com/isuPatches/WiseFy/blob/2.x/documentation/logcat.png)
 
+https://github.com/isuPatches/WiseFy/blob/2.x/documentation/logcat.png
+
+```
+02-17 21:07:46.160 5590-5590/com.isupatches.wisefysample D/WiseFyConnection: Current SSID: CantTouchThis, Desired SSID: CantTouchThis5g
+02-17 21:07:46.202 5590-5590/com.isupatches.wisefysample D/WiseFyConnection: Waiting 3000 milliseconds to connect to network with ssid CantTouchThis5g
+02-17 21:07:46.204 5590-5590/com.isupatches.wisefysample D/WiseFyConnection: Current SSID: <unknown ssid>, Desired SSID: CantTouchThis5g
+02-17 21:07:47.205 5590-5590/com.isupatches.wisefysample D/WiseFyConnection: Current time: 1518923267204, End time: 1518923269202 (waitToConnectToSSID)
+02-17 21:07:47.210 5590-5590/com.isupatches.wisefysample D/WiseFyConnection: Current SSID: CantTouchThis5g, Desired SSID: CantTouchThis5g
+02-17 21:07:47.215 5590-5590/com.isupatches.wisefysample D/WiseFyConnection: networkInfo: [type: WIFI[], state: CONNECTED/CONNECTED, reason: (unspecified), extra: "CantTouchThis5g", failover: false, available: true, roaming: false]
+02-17 21:07:47.216 5590-5590/com.isupatches.wisefysample D/WiseFyConnection: Network is connected
+```
+
 Please note `available: true` and `state: CONNECTED/CONNECTED`.  
 
 I am looking to verify three things:
