@@ -1,4 +1,4 @@
-1. Download aar
+1. Download the v2.1.0-BETA1 aar from here: https://github.com/isuPatches/WiseFy/releases/tag/v2.1.0-BETA1
 2. Import aar into project
 
 ![New Module](https://github.com/isuPatches/WiseFy/blob/2.x/documentation/new-module.png)
