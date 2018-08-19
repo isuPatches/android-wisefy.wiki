@@ -10,7 +10,7 @@ Please check the [Issues Board](https://github.com/isuPatches/WiseFy/issues) and
 * Please make sure all static code analysis checks pass
 * Please write tests
 * Please make sure current tests pass
-* Please help maintain the KDocs/JavaDocs and write new ones
+* Please help maintain the KDocs and write new ones
 * Once satisfied with your work, please submit a Pull Request and I'll be happy to review it!  All PRs need to be reviewed by a code owner.
 
 For merging:
