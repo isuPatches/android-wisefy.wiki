@@ -5,7 +5,7 @@ Please check the [Issues Board](https://github.com/isuPatches/WiseFy/issues) and
 * Please create an issue and use the [Main Board](https://github.com/isuPatches/WiseFy/projects/1) to denote its status
       - Please mark it with the appropriate labels as well (i.e. status, bug, TODO, etc.)
       - Each issue should have clear details (i.e. steps to reproduce if it's a bug or details of functionality if a new feature)
-* Please branch off 4.x to do any new work
+* Please branch off develop to do any new work
       - Branches should be prefixed with issue-# and a short description
 * Please make sure all static code analysis checks pass
 * Please write tests
